@@ -1,0 +1,1 @@
+import type {MetadataRoute} from 'next';export default function sitemap():MetadataRoute.Sitemap{const b=process.env.NEXT_PUBLIC_SITE_URL||'https://pizza-time-montmorency.vercel.app';return ['','/carte','/galerie','/contact'].map(x=>({url:b+x,lastModified:new Date(),changeFrequency:'weekly',priority:x?0.8:1}))}

@@ -1,0 +1,3 @@
+import type {Metadata} from 'next';import './globals.css';
+export const metadata:Metadata={title:{default:'Pizza Time Montmorency',template:'%s | Pizza Time Montmorency'},description:'Pizzas, menus, paninis, salades et tex-mex à Montmorency. Sur place, à emporter et livraison.',metadataBase:new URL(process.env.NEXT_PUBLIC_SITE_URL||'https://pizza-time-montmorency.vercel.app'),openGraph:{title:'Pizza Time Montmorency',description:'Votre pizzeria à Montmorency',type:'website',locale:'fr_FR'}};
+export default function RootLayout({children}:{children:React.ReactNode}){return <html lang="fr"><body>{children}</body></html>}

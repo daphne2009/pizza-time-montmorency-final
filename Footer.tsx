@@ -1,0 +1,1 @@
+export default function Footer(){return <footer className="border-t border-white/10 px-4 py-10 text-center text-sm text-white/60">© 2026 Pizza Time Montmorency — 110 avenue de Domont, 95160 Montmorency</footer>}
